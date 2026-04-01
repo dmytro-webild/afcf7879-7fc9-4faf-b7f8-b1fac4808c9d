@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { Zap, Shield, Star } from "lucide-react";
 import ContactText from '@/components/sections/contact/ContactText';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterBase from '@/components/sections/footer/FooterBase';
@@ -30,21 +31,13 @@ export default function LandingPage() {
       <NavbarLayoutFloatingOverlay
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "Chi Siamo",
-          id: "about",
-        },
+          name: "Chi Siamo",          id: "about"},
         {
-          name: "Servizi",
-          id: "features",
-        },
+          name: "Servizi",          id: "features"},
         {
-          name: "Contatti",
-          id: "contact",
-        },
+          name: "Contatti",          id: "contact"},
       ]}
       brandName="Elegantia Romana"
     />
@@ -53,21 +46,16 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroLogoBillboard
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       logoText="Elegantia Romana"
       description="L'eccellenza dell'alta sartoria artigianale italiana, nel cuore di Roma. Creiamo capi su misura che celebrano l'eleganza senza tempo."
       buttons={[
         {
-          text: "Crea la tua camicia",
-          href: "#configurator",
-        },
+          text: "Crea la tua camicia",          href: "#configurator"},
         {
-          text: "Prenota appuntamento",
-          href: "#contact",
-        },
+          text: "Prenota appuntamento",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg"
       imageAlt="Sartoria artigianale di lusso a Roma"
       mediaAnimation="slide-up"
     />
@@ -80,19 +68,13 @@ export default function LandingPage() {
       description="Ogni capo Elegantia Romana racconta una storia di dedizione, pazienza e precisione assoluta. Dalle asole ribattute a mano alle rifiniture manuali, la nostra missione è elevare l'arte sartoriale a forma d'arte contemporanea."
       metrics={[
         {
-          value: "100%",
-          title: "Artigianale",
-        },
+          value: "100%",          title: "Artigianale"},
         {
-          value: "20",
-          title: "Giorni di cura",
-        },
+          value: "20",          title: "Giorni di cura"},
         {
-          value: "Esclusivo",
-          title: "Su Misura",
-        },
+          value: "Esclusivo",          title: "Su Misura"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg"
       imageAlt="Dettaglio lavorazione sartoriale"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -105,29 +87,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Camiceria su misura",
-          description: "Lino, seta o cotone premium per un capo unico.",
-          buttonIcon: "Zap",
-          buttonHref: "#configurator",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=2",
-          imageAlt: "elegant italian tailoring studio",
-        },
+          title: "Camiceria su misura",          description: "Lino, seta o cotone premium per un capo unico.",          buttonIcon: Zap,
+          buttonHref: "#configurator",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg",          imageAlt: "elegant italian tailoring studio"},
         {
-          title: "Servizio Matrimonio",
-          description: "Consulenza sartoriale premium per il tuo giorno speciale.",
-          buttonIcon: "Shield",
-          buttonHref: "#contact",
-          imageSrc: "http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=2",
-          imageAlt: "hand sewing suit details",
-        },
+          title: "Servizio Matrimonio",          description: "Consulenza sartoriale premium per il tuo giorno speciale.",          buttonIcon: Shield,
+          buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg",          imageAlt: "hand sewing suit details"},
         {
-          title: "Sartoria Donna",
-          description: "Eleganza femminile con tessuti selezionati.",
-          buttonIcon: "Star",
-          buttonHref: "#contact",
-          imageSrc: "http://img.b2bpic.net/free-photo/elegantly-dressed-bearded-male-with-tattoos-hands-neck-chooses-new-costume-menswear-store_613910-19699.jpg",
-          imageAlt: "mens suit custom tailoring",
-        },
+          title: "Sartoria Donna",          description: "Eleganza femminile con tessuti selezionati.",          buttonIcon: Star,
+          buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/elegantly-dressed-bearded-male-with-tattoos-hands-neck-chooses-new-costume-menswear-store_613910-19699.jpg",          imageAlt: "mens suit custom tailoring"},
       ]}
       title="I nostri servizi premium"
       description="Dalla camiceria su misura al servizio esclusivo di abiti da matrimonio, offriamo un'esperienza sartoriale completa e personalizzata."
@@ -141,23 +108,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       team={[
         {
-          id: "t1",
-          name: "Alessandro",
-          role: "Maestro Sarto",
-          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg?_wi=1",
-        },
+          id: "t1",          name: "Alessandro",          role: "Maestro Sarto",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg"},
         {
-          id: "t2",
-          name: "Giulia",
-          role: "Designer",
-          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg?_wi=2",
-        },
+          id: "t2",          name: "Giulia",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg"},
         {
-          id: "t3",
-          name: "Marco",
-          role: "Ricamatore",
-          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg?_wi=3",
-        },
+          id: "t3",          name: "Marco",          role: "Ricamatore",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg"},
       ]}
       title="I nostri maestri sarti"
       description="Un team di artigiani dedicati che mettono passione e anni di esperienza in ogni punto fatto a mano."
@@ -172,25 +127,15 @@ export default function LandingPage() {
       author="Lorenzo M., Imprenditore"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/seductive-lady-pink-silk-robe-holds-champagne-flute_8353-90.jpg",
-          alt: "Cliente 1",
-        },
+          src: "http://img.b2bpic.net/free-photo/seductive-lady-pink-silk-robe-holds-champagne-flute_8353-90.jpg",          alt: "Cliente 1"},
         {
-          src: "http://img.b2bpic.net/free-photo/side-view-women-repair-sale-shop_23-2150746389.jpg",
-          alt: "Cliente 2",
-        },
+          src: "http://img.b2bpic.net/free-photo/side-view-women-repair-sale-shop_23-2150746389.jpg",          alt: "Cliente 2"},
         {
-          src: "http://img.b2bpic.net/free-photo/brunette-model-beige-stylish-clothes-with-bright-makeup-red-lips_158538-10816.jpg",
-          alt: "Cliente 3",
-        },
+          src: "http://img.b2bpic.net/free-photo/brunette-model-beige-stylish-clothes-with-bright-makeup-red-lips_158538-10816.jpg",          alt: "Cliente 3"},
         {
-          src: "http://img.b2bpic.net/free-photo/woman-s-hands-with-white-nails-lies-man-s-back_8353-684.jpg",
-          alt: "Cliente 4",
-        },
+          src: "http://img.b2bpic.net/free-photo/woman-s-hands-with-white-nails-lies-man-s-back_8353-684.jpg",          alt: "Cliente 4"},
         {
-          src: "http://img.b2bpic.net/free-photo/seductive-lady-pink-silk-robe-holds-champagne-flute_8353-90.jpg",
-          alt: "Cliente 5",
-        },
+          src: "http://img.b2bpic.net/free-photo/seductive-lady-pink-silk-robe-holds-champagne-flute_8353-90.jpg",          alt: "Cliente 5"},
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -201,14 +146,11 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={false}
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       text="Vieni a trovarci nella nostra sartoria a Via Corsica 12, Roma, per una consulenza personalizzata. Aperto tutti i giorni fino alle 19:00."
       buttons={[
         {
-          text: "Chiama ora",
-          href: "tel:0669489370",
-        },
+          text: "Chiama ora",          href: "tel:0669489370"},
       ]}
     />
   </div>
@@ -217,38 +159,25 @@ export default function LandingPage() {
       <FooterBase
       columns={[
         {
-          title: "Contatti",
-          items: [
+          title: "Contatti",          items: [
             {
-              label: "Via Corsica 12, Roma",
-              href: "#",
-            },
+              label: "Via Corsica 12, Roma",              href: "#"},
             {
-              label: "06 6948 9370",
-              href: "tel:0669489370",
-            },
+              label: "06 6948 9370",              href: "tel:0669489370"},
           ],
         },
         {
-          title: "Servizi",
-          items: [
+          title: "Servizi",          items: [
             {
-              label: "Camicie su Misura",
-              href: "#",
-            },
+              label: "Camicie su Misura",              href: "#"},
             {
-              label: "Abiti Matrimonio",
-              href: "#",
-            },
+              label: "Abiti Matrimonio",              href: "#"},
           ],
         },
         {
-          title: "Social",
-          items: [
+          title: "Social",          items: [
             {
-              label: "Instagram",
-              href: "https://instagram.com/elegantia_romana",
-            },
+              label: "Instagram",              href: "https://instagram.com/elegantia_romana"},
           ],
         },
       ]}

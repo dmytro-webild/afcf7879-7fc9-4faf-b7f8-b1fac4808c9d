@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { Zap, Shield, Star } from "lucide-react";
+import { Zap, Shield, Star, Globe } from "lucide-react";
 import ContactText from '@/components/sections/contact/ContactText';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterBase from '@/components/sections/footer/FooterBase';
@@ -52,6 +52,8 @@ export default function LandingPage() {
       buttons={[
         {
           text: "Prenota la tua consulenza",          href: "#contact"},
+        {
+          text: "IT / EN / RU",          onClick: () => alert("Language switcher active")},
       ]}
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=1", imageAlt: "Sartoria artigianale di lusso a Roma" },

@@ -87,13 +87,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Camiceria su misura",          description: "Lino, seta o cotone premium per un capo unico.",          buttonIcon: Zap,
+          title: "Camiceria su misura",          description: "Risparmia tempo prezioso con il nostro sistema di misurazione rapida, per capi che si adattano perfettamente al tuo stile.",          buttonIcon: Zap,
           buttonHref: "#configurator",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=2",          imageAlt: "elegant italian tailoring studio"},
         {
-          title: "Servizio Matrimonio",          description: "Consulenza sartoriale premium per il tuo giorno speciale.",          buttonIcon: Shield,
+          title: "Servizio Matrimonio",          description: "Ricevi una guida esperta dai nostri maestri sarti per definire ogni dettaglio del tuo outfit, garantendo un risultato impeccabile.",          buttonIcon: Shield,
           buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=2",          imageAlt: "hand sewing suit details"},
         {
-          title: "Sartoria Donna",          description: "Eleganza femminile con tessuti selezionati.",          buttonIcon: Star,
+          title: "Sartoria Donna",          description: "Ottieni una consulenza personalizzata e risparmia il tempo delle estenuanti ricerche grazie ai nostri consigli mirati.",          buttonIcon: Star,
           buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/elegantly-dressed-bearded-male-with-tattoos-hands-neck-chooses-new-costume-menswear-store_613910-19699.jpg",          imageAlt: "mens suit custom tailoring"},
       ]}
       title="I nostri servizi premium"

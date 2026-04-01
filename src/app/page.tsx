@@ -6,7 +6,7 @@ import { Zap, Shield, Star } from "lucide-react";
 import ContactText from '@/components/sections/contact/ContactText';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterBase from '@/components/sections/footer/FooterBase';
-import HeroLogoBillboard from '@/components/sections/hero/HeroLogoBillboard';
+import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarousel';
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import TeamCardFive from '@/components/sections/team/TeamCardFive';
@@ -44,10 +44,10 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroLogoBillboard
+      <HeroBillboardCarousel
       background={{
         variant: "gradient-bars"}}
-      logoText="Elegantia Romana"
+      title="Elegantia Romana"
       description="L'eccellenza dell'alta sartoria artigianale italiana, nel cuore di Roma. Creiamo capi su misura che celebrano l'eleganza senza tempo."
       buttons={[
         {
@@ -55,9 +55,11 @@ export default function LandingPage() {
         {
           text: "Prenota appuntamento",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=1"
-      imageAlt="Sartoria artigianale di lusso a Roma"
-      mediaAnimation="slide-up"
+      mediaItems={[
+        { imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=1", imageAlt: "Sartoria artigianale di lusso a Roma" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=1", imageAlt: "Dettaglio lavorazione sartoriale" }
+      ]}
+      className="py-20"
     />
   </div>
 

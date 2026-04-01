@@ -51,7 +51,7 @@ export default function LandingPage() {
       description="L'eccellenza dell'alta sartoria artigianale italiana, nel cuore di Roma. Creiamo capi su misura che celebrano l'eleganza senza tempo."
       buttons={[
         {
-          text: "Scopri l'Eccellenza Sartoriale",          href: "#configurator"},
+          text: "Prenota la tua consulenza gratuita",          href: "#configurator"},
         {
           text: "Prenota appuntamento",          href: "#contact"},
       ]}

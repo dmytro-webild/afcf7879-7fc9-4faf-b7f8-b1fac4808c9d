@@ -70,11 +70,11 @@ export default function LandingPage() {
       description="Ogni capo Elegantia Romana racconta una storia di dedizione, pazienza e precisione assoluta. Dalle asole ribattute a mano alle rifiniture manuali, la nostra missione è elevare l'arte sartoriale a forma d'arte contemporanea."
       metrics={[
         {
-          value: "100%",          title: "Artigianale"},
+          value: "100%",          title: "Artigianalità Italiana"},
         {
-          value: "20",          title: "Giorni di cura"},
+          value: "20",          title: "Tempi di Realizzazione"},
         {
-          value: "Esclusivo",          title: "Su Misura"},
+          value: "Esclusivo",          title: "Esperienza Su Misura"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=1"
       imageAlt="Dettaglio lavorazione sartoriale"

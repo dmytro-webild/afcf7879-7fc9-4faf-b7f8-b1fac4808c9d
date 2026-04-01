@@ -55,7 +55,7 @@ export default function LandingPage() {
         {
           text: "Prenota appuntamento",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=1"
       imageAlt="Sartoria artigianale di lusso a Roma"
       mediaAnimation="slide-up"
     />
@@ -74,7 +74,7 @@ export default function LandingPage() {
         {
           value: "Esclusivo",          title: "Su Misura"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=1"
       imageAlt="Dettaglio lavorazione sartoriale"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -88,10 +88,10 @@ export default function LandingPage() {
       features={[
         {
           title: "Camiceria su misura",          description: "Lino, seta o cotone premium per un capo unico.",          buttonIcon: Zap,
-          buttonHref: "#configurator",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg",          imageAlt: "elegant italian tailoring studio"},
+          buttonHref: "#configurator",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=2",          imageAlt: "elegant italian tailoring studio"},
         {
           title: "Servizio Matrimonio",          description: "Consulenza sartoriale premium per il tuo giorno speciale.",          buttonIcon: Shield,
-          buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg",          imageAlt: "hand sewing suit details"},
+          buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/sewing-thread-red-needles_169016-5006.jpg?_wi=2",          imageAlt: "hand sewing suit details"},
         {
           title: "Sartoria Donna",          description: "Eleganza femminile con tessuti selezionati.",          buttonIcon: Star,
           buttonHref: "#contact",          imageSrc: "http://img.b2bpic.net/free-photo/elegantly-dressed-bearded-male-with-tattoos-hands-neck-chooses-new-costume-menswear-store_613910-19699.jpg",          imageAlt: "mens suit custom tailoring"},
@@ -108,11 +108,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       team={[
         {
-          id: "t1",          name: "Alessandro",          role: "Maestro Sarto",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg"},
+          id: "t1",          name: "Alessandro",          role: "Maestro Sarto",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg?_wi=1"},
         {
-          id: "t2",          name: "Giulia",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg"},
+          id: "t2",          name: "Giulia",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg?_wi=2"},
         {
-          id: "t3",          name: "Marco",          role: "Ricamatore",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg"},
+          id: "t3",          name: "Marco",          role: "Ricamatore",          imageSrc: "http://img.b2bpic.net/free-photo/clothes-designer-working-store_23-2148915558.jpg?_wi=3"},
       ]}
       title="I nostri maestri sarti"
       description="Un team di artigiani dedicati che mettono passione e anni di esperienza in ogni punto fatto a mano."

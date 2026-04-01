@@ -151,6 +151,8 @@ export default function LandingPage() {
       buttons={[
         {
           text: "Chiama ora",          href: "tel:0669489370"},
+        {
+          text: "Prenota consulenza",          href: "#booking"},
       ]}
     />
   </div>

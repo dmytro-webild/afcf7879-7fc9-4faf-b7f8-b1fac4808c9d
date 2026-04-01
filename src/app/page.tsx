@@ -47,7 +47,7 @@ export default function LandingPage() {
       <HeroBillboardCarousel
       background={{
         variant: "gradient-bars"}}
-      title="Elegantia Romana"
+      title="Esalta la tua unicità con il nostro servizio di bespoke tailoring"
       description="L'eccellenza dell'alta sartoria artigianale italiana, nel cuore di Roma. Creiamo capi su misura che celebrano l'eleganza senza tempo."
       buttons={[
         {

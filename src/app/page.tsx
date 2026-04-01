@@ -126,7 +126,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonial="La cura per i dettagli di Elegantia Romana è ineguagliabile. Il mio abito su misura è perfetto, un capolavoro di artigianalità che porto con estremo orgoglio."
       rating={5}
-      author="Lorenzo M., Imprenditore"
+      author="Lorenzo M., Cliente di lunga data"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/seductive-lady-pink-silk-robe-holds-champagne-flute_8353-90.jpg",          alt: "Cliente 1"},

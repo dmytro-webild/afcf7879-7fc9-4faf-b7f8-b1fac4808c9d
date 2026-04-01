@@ -51,9 +51,7 @@ export default function LandingPage() {
       description="L'eccellenza dell'alta sartoria artigianale italiana, nel cuore di Roma. Creiamo capi su misura che celebrano l'eleganza senza tempo."
       buttons={[
         {
-          text: "Prenota la tua consulenza",          href: "#configurator"},
-        {
-          text: "Prenota appuntamento",          href: "#contact"},
+          text: "Prenota la tua consulenza",          href: "#contact"},
       ]}
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-groom-s-cufflinks-shirt_8353-645.jpg?_wi=1", imageAlt: "Sartoria artigianale di lusso a Roma" },

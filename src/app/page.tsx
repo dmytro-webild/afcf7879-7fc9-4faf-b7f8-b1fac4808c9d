@@ -47,7 +47,7 @@ export default function LandingPage() {
       <HeroBillboardCarousel
       background={{
         variant: "gradient-bars"}}
-      title="Esalta la tua unicità con il nostro servizio di bespoke tailoring"
+      title="Trasforma il tuo stile con l'eleganza su misura di Roma"
       description="L'eccellenza dell'alta sartoria artigianale italiana, nel cuore di Roma. Creiamo capi su misura che celebrano l'eleganza senza tempo."
       buttons={[
         {
